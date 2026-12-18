@@ -14,4 +14,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1207-unique-number-of-occurrences](https://github.com/ShrutiPingle/LeetCode/tree/master/1207-unique-number-of-occurrences) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0338-counting-bits](https://github.com/ShrutiPingle/LeetCode/tree/master/0338-counting-bits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0338-counting-bits](https://github.com/ShrutiPingle/LeetCode/tree/master/0338-counting-bits) |
 <!---LeetCode Topics End-->
